@@ -1,0 +1,7 @@
+﻿src/screens/bids/BidListScreen.tsx(55,33): error TS2322: Type '"active" | "winning" | "outbid" | "pending"' is not assignable to type 'BidStatus'.
+  Type '"pending"' is not assignable to type 'BidStatus'.
+src/screens/diamonds/DiamondDetailsScreen.tsx(73,37): error TS2322: Type '"active" | "closed" | "pending"' is not assignable to type 'BidStatus'.
+  Type '"pending"' is not assignable to type 'BidStatus'.
+src/screens/diamonds/DiamondListScreen.tsx(64,41): error TS2322: Type '"active" | "closed" | "pending"' is not assignable to type 'BidStatus'.
+  Type '"pending"' is not assignable to type 'BidStatus'.
+src/theme/styles.ts(167,3): error TS2353: Object literal may only specify known properties, and 'fontSize' does not exist in type 'ViewStyle'.

@@ -1,0 +1,33 @@
+﻿src/components/GradientBackground.tsx(27,7): error TS2769: No overload matches this call.
+  Overload 1 of 2, '(props: LinearGradientProps): LinearGradient', gave the following error.
+    Type 'string[] | readonly [string, string, ...string[]]' is not assignable to type 'readonly [ColorValue, ColorValue, ...ColorValue[]]'.
+      Type 'string[]' is not assignable to type 'readonly [ColorValue, ColorValue, ...ColorValue[]]'.
+        Source provides no match for required element at position 0 in target.
+  Overload 2 of 2, '(props: LinearGradientProps, context: any): LinearGradient', gave the following error.
+    Type 'string[] | readonly [string, string, ...string[]]' is not assignable to type 'readonly [ColorValue, ColorValue, ...ColorValue[]]'.
+      Type 'string[]' is not assignable to type 'readonly [ColorValue, ColorValue, ...ColorValue[]]'.
+        Source provides no match for required element at position 0 in target.
+src/components/GradientCard.tsx(24,7): error TS2769: No overload matches this call.
+  Overload 1 of 2, '(props: LinearGradientProps): LinearGradient', gave the following error.
+    Type 'string[] | readonly [string, string, ...string[]]' is not assignable to type 'readonly [ColorValue, ColorValue, ...ColorValue[]]'.
+      Type 'string[]' is not assignable to type 'readonly [ColorValue, ColorValue, ...ColorValue[]]'.
+        Source provides no match for required element at position 0 in target.
+  Overload 2 of 2, '(props: LinearGradientProps, context: any): LinearGradient', gave the following error.
+    Type 'string[] | readonly [string, string, ...string[]]' is not assignable to type 'readonly [ColorValue, ColorValue, ...ColorValue[]]'.
+      Type 'string[]' is not assignable to type 'readonly [ColorValue, ColorValue, ...ColorValue[]]'.
+        Source provides no match for required element at position 0 in target.
+src/screens/bids/BidListScreen.tsx(21,43): error TS2339: Property 'getBids' does not exist on type 'BidService'.
+src/screens/bids/BidListScreen.tsx(53,31): error TS2551: Property 'diamond' does not exist on type 'Bid'. Did you mean 'diamondId'?
+src/screens/diamonds/DiamondDetailsScreen.tsx(25,51): error TS2551: Property 'getDiamond' does not exist on type 'DiamondService'. Did you mean 'getDiamonds'?
+src/screens/diamonds/DiamondDetailsScreen.tsx(70,29): error TS2322: Type '({ backfaceVisibility?: "visible" | "hidden" | undefined; backgroundColor?: ColorValue | undefined; borderBlockColor?: ColorValue | undefined; borderBlockEndColor?: ColorValue | undefined; ... 123 more ...; translateY?: AnimatableNumericValue | undefined; } | { ...; })[]' is not assignable to type 'ViewStyle'.
+  Types of property 'filter' are incompatible.
+    Type '{ <S extends { backfaceVisibility?: "visible" | "hidden" | undefined; backgroundColor?: ColorValue | undefined; borderBlockColor?: ColorValue | undefined; borderBlockEndColor?: ColorValue | undefined; ... 123 more ...; translateY?: AnimatableNumericValue | undefined; } | { ...; }>(predicate: (value: { ...; } | { ......' is not assignable to type 'string | readonly FilterFunction[] | undefined'.
+src/screens/diamonds/DiamondDetailsScreen.tsx(73,37): error TS2322: Type '"active" | "closed" | "pending"' is not assignable to type 'BidStatus'.
+  Type '"pending"' is not assignable to type 'BidStatus'.
+src/screens/diamonds/DiamondListScreen.tsx(64,41): error TS2322: Type '"active" | "closed" | "pending"' is not assignable to type 'BidStatus'.
+  Type '"pending"' is not assignable to type 'BidStatus'.
+src/screens/users/ProfileScreen.tsx(41,29): error TS2322: Type 'string' is not assignable to type 'number'.
+src/services/auth/authService.ts(8,22): error TS2339: Property 'token' does not exist on type 'AuthResponse'.
+src/services/auth/authService.ts(9,66): error TS2339: Property 'token' does not exist on type 'AuthResponse'.
+src/theme/styles.ts(167,3): error TS2353: Object literal may only specify known properties, and 'fontSize' does not exist in type 'ViewStyle'.
+src/utils/imageCache.ts(37,30): error TS2554: Expected 1 arguments, but got 0.

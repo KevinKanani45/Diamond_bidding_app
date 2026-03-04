@@ -1,0 +1,75 @@
+﻿src/components/EmptyState.tsx(3,26): error TS2307: Cannot find module '@expo/vector-icons' or its corresponding type declarations.
+src/components/GradientBackground.tsx(27,7): error TS2769: No overload matches this call.
+  Overload 1 of 2, '(props: LinearGradientProps): LinearGradient', gave the following error.
+    Type 'string[]' is not assignable to type 'readonly [ColorValue, ColorValue, ...ColorValue[]]'.
+      Source provides no match for required element at position 0 in target.
+  Overload 2 of 2, '(props: LinearGradientProps, context: any): LinearGradient', gave the following error.
+    Type 'string[]' is not assignable to type 'readonly [ColorValue, ColorValue, ...ColorValue[]]'.
+      Source provides no match for required element at position 0 in target.
+src/components/GradientCard.tsx(24,7): error TS2769: No overload matches this call.
+  Overload 1 of 2, '(props: LinearGradientProps): LinearGradient', gave the following error.
+    Type 'string[]' is not assignable to type 'readonly [ColorValue, ColorValue, ...ColorValue[]]'.
+      Source provides no match for required element at position 0 in target.
+  Overload 2 of 2, '(props: LinearGradientProps, context: any): LinearGradient', gave the following error.
+    Type 'string[]' is not assignable to type 'readonly [ColorValue, ColorValue, ...ColorValue[]]'.
+      Source provides no match for required element at position 0 in target.
+src/components/icons/IconButton.tsx(3,79): error TS2307: Cannot find module '@expo/vector-icons' or its corresponding type declarations.
+src/components/icons/StatusIcon.tsx(3,26): error TS2307: Cannot find module '@expo/vector-icons' or its corresponding type declarations.
+src/components/OptimizedImage.tsx(26,29): error TS2322: Type 'ViewStyle | undefined' is not assignable to type 'ImageStyle | Falsy | RegisteredStyle<ImageStyle> | RecursiveArray<ImageStyle | Falsy | RegisteredStyle<ImageStyle>> | readonly (ImageStyle | ... 1 more ... | RegisteredStyle<...>)[]'.
+  Type 'ViewStyle' is not assignable to type 'ImageStyle | Falsy | RegisteredStyle<ImageStyle> | RecursiveArray<ImageStyle | Falsy | RegisteredStyle<ImageStyle>> | readonly (ImageStyle | ... 1 more ... | RegisteredStyle<...>)[]'.
+    Type 'ViewStyle' is not assignable to type 'ImageStyle'.
+      Types of property 'overflow' are incompatible.
+        Type '"visible" | "hidden" | "scroll" | undefined' is not assignable to type '"visible" | "hidden" | undefined'.
+          Type '"scroll"' is not assignable to type '"visible" | "hidden" | undefined'.
+src/components/skeletons/SkeletonLoader.tsx(36,9): error TS2769: No overload matches this call.
+  Overload 1 of 2, '(props: ViewProps): View', gave the following error.
+    Type '{ width: string | number; height: number; borderRadius: number; backgroundColor: string; }' is not assignable to type 'ViewStyle | Falsy | RegisteredStyle<ViewStyle> | RecursiveArray<ViewStyle | Falsy | RegisteredStyle<ViewStyle>> | readonly (ViewStyle | ... 1 more ... | RegisteredStyle<...>)[]'.
+      Types of property 'width' are incompatible.
+        Type 'string | number' is not assignable to type 'DimensionValue | undefined'.
+          Type 'string' is not assignable to type 'DimensionValue | undefined'.
+  Overload 2 of 2, '(props: ViewProps, context: any): View', gave the following error.
+    Type '{ width: string | number; height: number; borderRadius: number; backgroundColor: string; }' is not assignable to type 'ViewStyle | Falsy | RegisteredStyle<ViewStyle> | RecursiveArray<ViewStyle | Falsy | RegisteredStyle<ViewStyle>> | readonly (ViewStyle | ... 1 more ... | RegisteredStyle<...>)[]'.
+      Types of property 'width' are incompatible.
+        Type 'string | number' is not assignable to type 'DimensionValue | undefined'.
+          Type 'string' is not assignable to type 'DimensionValue | undefined'.
+src/screens/auth/LoginScreen.tsx(45,80): error TS2339: Property 'card' does not exist on type 'ColorPalette'.
+src/screens/auth/LoginScreen.tsx(58,80): error TS2339: Property 'card' does not exist on type 'ColorPalette'.
+src/screens/bids/BidListScreen.tsx(11,19): error TS2305: Module '"../../theme/styles"' has no exported member 'FONT_SIZE'.
+src/screens/bids/BidListScreen.tsx(11,30): error TS2305: Module '"../../theme/styles"' has no exported member 'FONT_WEIGHT'.
+src/screens/bids/BidListScreen.tsx(21,43): error TS2339: Property 'getMyBids' does not exist on type 'BidService'.
+src/screens/bids/BidListScreen.tsx(50,47): error TS2322: Type '"surface"' is not assignable to type '"primary" | "secondary" | "accent" | "success" | "error" | "info" | undefined'.
+src/screens/bids/BidListScreen.tsx(53,31): error TS2551: Property 'diamond' does not exist on type 'Bid'. Did you mean 'diamondId'?
+src/screens/bids/BidListScreen.tsx(53,65): error TS2551: Property 'diamond_id' does not exist on type 'Bid'. Did you mean 'diamondId'?
+src/screens/bids/BidListScreen.tsx(66,40): error TS2339: Property 'created_at' does not exist on type 'Bid'.
+src/screens/diamonds/DiamondDetailsScreen.tsx(14,19): error TS2305: Module '"../../theme/styles"' has no exported member 'FONT_SIZE'.
+src/screens/diamonds/DiamondDetailsScreen.tsx(14,30): error TS2305: Module '"../../theme/styles"' has no exported member 'FONT_WEIGHT'.
+src/screens/diamonds/DiamondDetailsScreen.tsx(25,51): error TS2551: Property 'getDiamond' does not exist on type 'DiamondService'. Did you mean 'getDiamonds'?
+src/screens/diamonds/DiamondDetailsScreen.tsx(65,37): error TS2339: Property 'images' does not exist on type 'Diamond'.
+src/screens/diamonds/DiamondDetailsScreen.tsx(70,29): error TS2322: Type '({ backfaceVisibility?: "visible" | "hidden" | undefined; backgroundColor?: ColorValue | undefined; borderBlockColor?: ColorValue | undefined; borderBlockEndColor?: ColorValue | undefined; ... 123 more ...; translateY?: AnimatableNumericValue | undefined; } | { ...; })[]' is not assignable to type 'ViewStyle'.
+  Types of property 'filter' are incompatible.
+    Type '{ <S extends { backfaceVisibility?: "visible" | "hidden" | undefined; backgroundColor?: ColorValue | undefined; borderBlockColor?: ColorValue | undefined; borderBlockEndColor?: ColorValue | undefined; ... 123 more ...; translateY?: AnimatableNumericValue | undefined; } | { ...; }>(predicate: (value: { ...; } | { ......' is not assignable to type 'string | readonly FilterFunction[] | undefined'.
+src/screens/diamonds/DiamondDetailsScreen.tsx(73,37): error TS2322: Type '"active" | "closed" | "pending"' is not assignable to type 'BidStatus'.
+  Type '"pending"' is not assignable to type 'BidStatus'.
+src/screens/diamonds/DiamondDetailsScreen.tsx(84,91): error TS2339: Property 'carat' does not exist on type 'Diamond'.
+src/screens/diamonds/DiamondDetailsScreen.tsx(88,91): error TS2339: Property 'cut' does not exist on type 'Diamond'.
+src/screens/diamonds/DiamondDetailsScreen.tsx(92,91): error TS2339: Property 'clarity' does not exist on type 'Diamond'.
+src/screens/diamonds/DiamondDetailsScreen.tsx(96,91): error TS2339: Property 'color' does not exist on type 'Diamond'.
+src/screens/diamonds/DiamondListScreen.tsx(12,19): error TS2305: Module '"../../theme/styles"' has no exported member 'FONT_SIZE'.
+src/screens/diamonds/DiamondListScreen.tsx(12,30): error TS2305: Module '"../../theme/styles"' has no exported member 'FONT_WEIGHT'.
+src/screens/diamonds/DiamondListScreen.tsx(55,51): error TS2322: Type '"surface"' is not assignable to type '"primary" | "secondary" | "accent" | "success" | "error" | "info" | undefined'.
+src/screens/diamonds/DiamondListScreen.tsx(57,38): error TS2339: Property 'images' does not exist on type 'Diamond'.
+src/screens/diamonds/DiamondListScreen.tsx(64,41): error TS2322: Type '"active" | "closed" | "pending"' is not assignable to type 'BidStatus'.
+  Type '"pending"' is not assignable to type 'BidStatus'.
+src/screens/diamonds/DiamondListScreen.tsx(69,87): error TS2339: Property 'carat' does not exist on type 'Diamond'.
+src/screens/diamonds/DiamondListScreen.tsx(74,87): error TS2339: Property 'cut' does not exist on type 'Diamond'.
+src/screens/results/ResultListScreen.tsx(11,19): error TS2305: Module '"../../theme/styles"' has no exported member 'FONT_SIZE'.
+src/screens/results/ResultListScreen.tsx(11,30): error TS2305: Module '"../../theme/styles"' has no exported member 'FONT_WEIGHT'.
+src/screens/results/ResultListScreen.tsx(50,47): error TS2322: Type '"surface"' is not assignable to type '"primary" | "secondary" | "accent" | "success" | "error" | "info" | undefined'.
+src/screens/users/ProfileScreen.tsx(10,19): error TS2305: Module '"../../theme/styles"' has no exported member 'FONT_SIZE'.
+src/screens/users/ProfileScreen.tsx(10,30): error TS2305: Module '"../../theme/styles"' has no exported member 'FONT_WEIGHT'.
+src/screens/users/ProfileScreen.tsx(40,42): error TS2339: Property 'profileImage' does not exist on type 'User'.
+src/screens/users/ProfileScreen.tsx(41,29): error TS2322: Type 'string' is not assignable to type 'number'.
+src/services/auth/authService.ts(8,22): error TS2339: Property 'token' does not exist on type 'AuthResponse'.
+src/services/auth/authService.ts(9,66): error TS2339: Property 'token' does not exist on type 'AuthResponse'.
+src/theme/styles.ts(150,3): error TS2353: Object literal may only specify known properties, and 'fontSize' does not exist in type 'ViewStyle'.
+src/utils/imageCache.ts(37,30): error TS2554: Expected 1 arguments, but got 0.
